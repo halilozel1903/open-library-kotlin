@@ -5,10 +5,10 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/open-library-kotlin/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/open-library-kotlin/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/open-library-kotlin"><img src="https://jitpack.io/v/halilozel1903/open-library-kotlin.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
   <img src="https://img.shields.io/badge/Open%20Library-API-2F5D50" alt="Open Library API">
   <img src="https://img.shields.io/badge/Ktor-3.6-087CFA?logo=ktor&logoColor=white" alt="Ktor 3.6">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.12-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/minSdk-24-3DDC84?logo=android&logoColor=white" alt="minSdk 24">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
 </p>
@@ -108,10 +108,10 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.open-library-kotlin:openlibrary:1.0.0")
+    implementation("com.github.halilozel1903.open-library-kotlin:openlibrary:1.1.0")
 
     // Optional: use OkHttp instead of Ktor's CIO engine.
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")
+    implementation("io.ktor:ktor-client-okhttp:3.6.3")
 }
 ```
 
@@ -282,13 +282,22 @@ adb shell am start -n io.github.halilozel1903.openlibrary.sample/.MainActivity -
 | `openlibrary` | Pure Kotlin/JVM: `OpenLibraryClient`, models, `OpenLibraryCovers`, `OpenLibraryIds`, `Isbn`. Published as `openlibrary` |
 | `sample` | Shelf, the reading list app for tablets and phones, with screenshot scenes |
 
+## Requirements
+
+- Any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Jetpack Compose (BOM 2026.09) · Material 3 · Coil 3 (sample) · GitHub Actions with Android emulators
+Kotlin 2.5 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Jetpack Compose (BOM 2026.12) · Material 3 · Coil 3 (sample) · GitHub Actions with Android emulators
 
 ## Data and covers
 
 Book data comes from [Open Library](https://openlibrary.org), an open project of the [Internet Archive](https://archive.org). Cover images and author photos are served by covers.openlibrary.org; their rights belong to their respective owners. This project is not affiliated with or endorsed by Open Library or the Internet Archive, and this repository does not include any of their data or images apart from the screenshots captured from the live service.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
