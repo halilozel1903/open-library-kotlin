@@ -83,7 +83,7 @@ object Repositories {
         // Shares OkHttp with Coil.
         engine = OkHttp.create()
         // Open Library asks apps to say who they are and how to reach them.
-        userAgent = "Shelf/1.0.0 (open-library-kotlin sample; +https://github.com/halilozel1903/open-library-kotlin)"
+        userAgent = "Shelf/1.1.0 (open-library-kotlin sample; +https://github.com/halilozel1903/open-library-kotlin)"
         requestTimeoutMillis = 45_000
         this.retries = retries
     }
