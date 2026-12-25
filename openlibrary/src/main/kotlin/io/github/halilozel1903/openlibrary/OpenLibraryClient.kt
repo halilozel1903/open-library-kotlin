@@ -296,7 +296,7 @@ public class OpenLibraryClient(configure: OpenLibraryConfig.() -> Unit = {}) : A
 
         /** Sent when [OpenLibraryConfig.userAgent] is not set. Set your own app name and contact. */
         public const val DEFAULT_USER_AGENT: String =
-            "open-library-kotlin/1.0.0 (+https://github.com/halilozel1903/open-library-kotlin)"
+            "open-library-kotlin/1.1.0 (+https://github.com/halilozel1903/open-library-kotlin)"
 
         private const val MAX_REDIRECTS = 3
 
